@@ -1,6 +1,6 @@
 import type { Crypto } from "./types";
 
-import btcIcon from "./assets/btc.svg"; import ethIcon from "./assets/eth.svg"; import ltcIcon from "./assets/ltc.svg";
+import btcIcon from "./assets/btc.svg"; import ethIcon from "./assets/eth.svg"; import ltcIcon from "./assets/ltc.svg"; import dogeIcon from "./assets/doge.svg";
 
 export const cryptos: Crypto[] = [ { 
     name: "Bitcoin", 
@@ -19,5 +19,11 @@ export const cryptos: Crypto[] = [ {
     symbol: "LTC", 
     address: "Lbu8Bnkp7MJEB8ksrc34Wwz9obeT6jmXDc", 
     icon: ltcIcon 
-} 
+},
+{ 
+    name: "Dogecoin", 
+    symbol: "DOGE", 
+    address: "DCeviGVcndAYSBbT68btMo7vqkCGyRw6W6", 
+    icon: dogeIcon 
+}  
 ]
